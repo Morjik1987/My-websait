@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мой сайт-визитка</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+      text-align: center;
+      color: #333;
+    }
+    header {
+      background: rgba(0,0,0,0.5);
+      color: white;
+      padding: 20px;
+      font-size: 28px;
+    }
+    main {
+      padding: 40px 20px;
+    }
+    img {
+      max-width: 250px;
+      border-radius: 50%;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      margin: 20px 0;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 10px 0;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #4CAF50;
+      color: white;
+      padding: 12px 25px;
+      margin: 10px;
+      border-radius: 30px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #45a049;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>Добро пожаловать на мой сайт!</header>
+  <main>
+    <img src="https://picsum.photos/250" alt="Моя фотография">
+    <h1>Привет, я Александр</h1>
+    <p>Я создаю сайты и изучаю новые технологии 🚀</p>
+
+    <div class="buttons">
+      <a href="https://t.me/" class="btn" target="_blank">Мой Telegram</a>
+      <a href="mailto:example@mail.com" class="btn">Написать на почту</a>
+      <a href="#" class="btn">Подробнее обо мне</a>
+    </div>
+  </main>
+</body>
+</html>
